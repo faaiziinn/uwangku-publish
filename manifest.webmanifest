@@ -1,0 +1,19 @@
+{
+  "name": "Uwangku",
+  "short_name": "Uwangku",
+  "description": "Aplikasi keuangan pribadi dan usaha untuk mencatat transaksi, mengatur anggaran, membaca laporan, dan mencadangkan data.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6faf8",
+  "theme_color": "#0b7a53",
+  "lang": "id",
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
