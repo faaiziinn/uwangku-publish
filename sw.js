@@ -1,4 +1,4 @@
-const CACHE = 'uwangku-v2';
+const CACHE = 'uwangku-v3';
 const CORE = [
   './',
   './index.html',
